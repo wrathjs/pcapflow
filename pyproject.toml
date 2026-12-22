@@ -16,6 +16,11 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Topic :: System :: Networking :: Monitoring",
 ]
+
+[project.urls]
+Homepage = "https://github.com/wrathjs/pcapflow"
+Repository = "https://github.com/wrathjs/pcapflow"
+Issues = "https://github.com/wrathjs/pcapflow/issues"
 dependencies = ["dpkt>=1.9"]
 
 [project.scripts]
