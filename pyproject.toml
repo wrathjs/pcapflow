@@ -9,19 +9,19 @@ description = "Turn a pcap capture into JSONL network flows."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Olivia" }]
+authors = [{ name = "Roman" }]
 keywords = ["pcap", "network", "flows", "soc", "triage"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
     "Topic :: System :: Networking :: Monitoring",
 ]
+dependencies = ["dpkt>=1.9"]
 
 [project.urls]
 Homepage = "https://github.com/wrathjs/pcapflow"
 Repository = "https://github.com/wrathjs/pcapflow"
 Issues = "https://github.com/wrathjs/pcapflow/issues"
-dependencies = ["dpkt>=1.9"]
 
 [project.scripts]
 pcapflow = "pcapflow.cli:main"
